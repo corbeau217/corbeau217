@@ -3,21 +3,20 @@
   <table align="center">
     <tr>
       <td width="79%" align="center">
-        <h2><b><a href="https://corbeau.site/">CORBEAU217</a></b></h2>
-        <h4>Software Development student in <i>Sydney, Australia</i></h4>
+        <h2><b>CORBEAU217</b></h2>
+        <h4>Software Development student<br>Game Development hobbyist<br><br><i>Sydney, Australia</i></h4>
         <!-- .... -->
-        <b>focus of study:</b><br />
-        <em><a href="https://en.wikipedia.org/wiki/Embedded_system">Embedded Systems</a></em><br />
+        <br><b>focus of study:</b><br />
         <em><a href="https://en.wikipedia.org/wiki/Computer_graphics_(computer_science)">Computer Graphics</a></em><br />
         <!-- .... -->
         <br />
         <br />
-        They / Them
+        <i>she / her / they / them</i>
         <br />
         <hr />
       </td>
-      <td width="20%">
-        <img src="./assets/fire.png" max-height="150"/>
+      <td width="20%" align="center">
+        <img src="./assets/bouncing_ball.gif"/>
       </td>
     </tr>
     <tr>

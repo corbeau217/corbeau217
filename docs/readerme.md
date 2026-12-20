@@ -1,10 +1,5 @@
 # Repo for github profile page
 
-## Disclaimer
-
-* This was made from the wonderful template by [Al Siam](https://github.com/alsiam/alsiam) (*thanks so much Al Siam!* :D)
-* I generated the page on `7th October 2023`, at `4pm GMT+11` (*Sydney daylight savings time*)
-
 ## Notes/changes
 
 <!--
@@ -23,6 +18,8 @@
     <!-- May 3rd, 2024 2:45 PM -->
     <li><code>[03/05/2024][14:45] >> </code><i>bigg restructure</i></li>
     <li><code>[08/05/2024][13:45] >> </code><i>fixed up links</i></li>
+    <!-- 20th Dec 2026 11:10 AM -->
+    <li><code>[20/12/2026][11:10] >> </code><i>cleaning up old information</i></li>
   </ul>
 <!--
 </details>
